@@ -43,6 +43,18 @@
                                 <td>John Doe</td>
                                 <td>johndoe@sample.com</td>
                             </tr>
+                            <tr>
+                                <td>Miko Capinpin</td>
+                                <td>mikocapinpin@sample.com</td>
+                            </tr>
+                            <tr>
+                                <td>Lourdan Dungo</td>
+                                <td>lourdandungo@sample.com</td>
+                            </tr>
+                            <tr>
+                                <td>Darnel Garcia</td>
+                                <td>darnelgarcia@sample.com</td>
+                            </tr>
                         </tbody>
                     </table>
                 </div>
