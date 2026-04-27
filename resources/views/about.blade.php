@@ -55,6 +55,10 @@
                                 <td>Darnel Garcia</td>
                                 <td>darnelgarcia@sample.com</td>
                             </tr>
+                            <tr>
+                                <td>Spiderman</td>
+                                <td>spiderman@sample.com</td>
+                            </tr>
                         </tbody>
                     </table>
                 </div>
